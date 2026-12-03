@@ -91,7 +91,7 @@
                 </div>
 
                 <div class="cv-section">
-                    <p>AI/LLM developer focused on building practical tools on top of large language models: an MCP server for LLM-driven email workflows and a RAG pipeline for querying PDF archives in natural language, both open source, the latter built on the Claude API. Ability to analyse and communicate complex technical material clearly, developed through the study of physics and evidenced by an upcoming publication with Pisa University Press. Solid analytical background in statistical data analysis and quantitative reasoning (Python, NumPy, SciPy, Pandas).</p>
+                    <p>Physics graduate with a technical high school diploma in computer science. Building practical tools on top of large language models: an MCP server for LLM-driven email workflows, a RAG pipeline for querying PDF archives in natural language, built on the Claude API, and a tool that opens a side Claude Code instance to discuss a passage of a running session, all open source. Solid analytical background in statistical data analysis and quantitative reasoning (Python, NumPy, SciPy, Pandas), with SQL in a personal analysis of publication trends on arXiv. Ability to analyse and communicate complex technical material clearly, developed through the study of physics and evidenced by an upcoming publication with Pisa University Press.</p>
                 </div>
 
                 <div class="cv-section">
@@ -119,8 +119,10 @@
                     <div class="cv-entry">
                         <div class="cv-when">AI &amp; LLM tooling</div>
                         <div class="cv-what">
-                            <strong>APIs &amp; frameworks:</strong> Anthropic Claude API, OpenAI API, MCP (Model Context Protocol)<br>
-                            <strong>RAG &amp; retrieval:</strong> Sentence-transformers, ChromaDB, BM25, cross-encoder re-ranking
+                            <strong>APIs &amp; frameworks:</strong> Anthropic Claude API, OpenAI API, MCP (Model Context Protocol), tool calling<br>
+                            <strong>RAG &amp; retrieval:</strong> Sentence-transformers, ChromaDB, BM25, cross-encoder re-ranking<br>
+                            <strong>Local models:</strong> Ollama<br>
+                            <strong>Assisted development:</strong> Claude Code (daily use), including hooks
                         </div>
                     </div>
                     <div class="cv-entry">
@@ -136,21 +138,37 @@
                         <div class="cv-what">
                             <strong>Systems:</strong> Linux (Fedora, main system)<br>
                             <strong>Tools:</strong> Git, bash, LaTeX<br>
-                            <strong>Cloud:</strong> Cloudflare Workers, GitHub Pages
+                            <strong>Cloud:</strong> Cloudflare Workers (KV, D1), GitHub Pages<br>
+                            <strong>Web:</strong> Progressive Web Apps (service workers, offline cache), Chart.js
                         </div>
                     </div>
                     <div class="cv-entry">
                         <div class="cv-when">Data Analysis &amp; Statistics</div>
                         <div class="cv-what">
-                            <strong>Python libraries:</strong> NumPy, SciPy, Matplotlib, Pandas<br>
-                            <strong>BI tools:</strong> Tableau (basic)<br>
-                            <strong>Statistical skills:</strong> Statistical analysis of experimental data, model fitting, error propagation, goodness-of-fit tests, data visualization
+                            <strong>Python libraries:</strong> NumPy, SciPy, Matplotlib, Pandas, seaborn, Jupyter<br>
+                            <strong>Databases:</strong> SQL (SQLite)<br>
+                            <strong>BI &amp; spreadsheets:</strong> Excel (intermediate), Tableau (basic)<br>
+                            <strong>Statistical skills:</strong> Statistical analysis of experimental data, time series analysis, model fitting, error propagation, goodness-of-fit tests, data visualization
+                        </div>
+                    </div>
+                    <div class="cv-entry">
+                        <div class="cv-when">Documentation &amp; office</div>
+                        <div class="cv-what">
+                            <strong>Tools:</strong> LaTeX, Microsoft Word, PowerPoint, Adobe Acrobat, Photoshop (basic)
                         </div>
                     </div>
                 </div>
 
                 <div class="cv-section">
                     <h2>Projects</h2>
+                    <div class="cv-entry">
+                        <div class="cv-when">2026<br>Personal project</div>
+                        <div class="cv-what">
+                            <strong>claude-wait-what</strong> - A side Claude Code instance to discuss a passage of a running session.
+                            <p>Select a passage in a Claude Code session and press a key: a second, read-only instance opens beside it with the passage and the messages around it, while the main session goes on with its task. A SessionStart hook records which terminal pane each session runs in; adapters for Kitty, Konsole and tmux read the selection, and the passage is located in the session file by comparing raw markdown and rendered text. Python, no external dependencies.</p>
+                            <p>Project page: <a href="projects/claudewaitwhat.html">leonardocppn.github.io/projects/claudewaitwhat.html</a></p>
+                        </div>
+                    </div>
                     <div class="cv-entry">
                         <div class="cv-when">2026<br>Personal project</div>
                         <div class="cv-what">
@@ -173,6 +191,15 @@
                             <strong>arxiv-pulse</strong> - Publication trends on arXiv (1995&ndash;2025): physics vs CS/AI.
                             <p>Data collection from the arXiv API (~310 queries), cleaning, EDA, and visualization with pandas, NumPy, Matplotlib, seaborn, and Jupyter. Aggregations in SQL (SQLite). CS/AI overtakes physics around 2018 (share of total up from 2.8% in 1995 to 78.5% in 2025).</p>
                             <p>Repo: <a href="https://github.com/leonardocppn/arxiv-pulse">github.com/leonardocppn/arxiv-pulse</a></p>
+                        </div>
+                    </div>
+                    <div class="cv-entry">
+                        <div class="cv-when">Personal projects</div>
+                        <div class="cv-what">
+                            <strong>Smaller web apps</strong>
+                            <p><strong>Expenses Tracker</strong> - PWA for daily expenses, sleep and mood, with monthly breakdowns and correlation stats. Cloudflare Workers + D1 (SQLite), vanilla JS, Chart.js. <a href="https://github.com/leonardocppn/expenses-tracker-pwa">Repo</a></p>
+                            <p><strong>Book Club Tracker</strong> - PWA to follow the reading progress of a small book club, with Discord notifications at reading milestones. Cloudflare Workers + KV, vanilla JS. <a href="https://github.com/leonardocppn/book-club-tracker">Repo</a></p>
+                            <p><strong>Stoic Search</strong> - Browser homepage with a search bar, bookmarks saved in LocalStorage and a Marcus Aurelius quote for each day of the year. <a href="https://github.com/leonardocppn/stoic-search">Repo</a></p>
                         </div>
                     </div>
                 </div>
